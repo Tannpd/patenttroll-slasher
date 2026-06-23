@@ -59,7 +59,7 @@ PatentTroll/
 
 ### 2. Deploy
 - Click the **Deploy** button (no constructor parameters required).
-- After successful deployment, copy the contract address (e.g. `0x81D2Aa3D52Dd0588839274eDDad4b9727263da42`).
+- After successful deployment, copy the contract address (e.g. `0x0C8e5Ba3BccC98D3C2aeD3c69De4FaEAE9a67f20`).
 
 ---
 
