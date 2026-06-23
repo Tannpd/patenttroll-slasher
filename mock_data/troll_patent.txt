@@ -1,0 +1,19 @@
+PATENT SPECIFICATION & CLAIMS
+Title: System for Network-Based Image Transmission via Polygonal Interactive Element
+Patent Number: US-9999999-B2
+Inventor: Patent Holdings LLC
+
+ABSTRACT:
+A system and method for transferring digital image data from a first computing device to a second computing device over a wide area network (Internet) initiated by a user pressing a rectangular or square graphic user interface control.
+
+CLAIMS:
+1. A method for transmitting an image over a computer network comprising:
+   - displaying a user interface containing a square or rectangular button element on a first electronic terminal;
+   - detecting a user interaction with said button element;
+   - retrieving a stored digital image file from the local storage of the first terminal;
+   - transmitting said digital image file across a network connection using standard network protocols;
+   - receiving said digital image file on a second electronic terminal; and
+   - rendering said digital image file on the screen of the second terminal.
+
+2. The method of claim 1, wherein the network is the Internet.
+3. The method of claim 1, wherein the rectangular button is blue.

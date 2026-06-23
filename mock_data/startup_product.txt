@@ -1,0 +1,15 @@
+PRODUCT DOCUMENTATION
+Product Name: GamiChat
+Developer: GamerTech Solutions Ltd.
+Description: A real-time voice, video, and screen-sharing chat platform designed for gaming communities.
+
+TECHNICAL ARCHITECTURE & FEATURES:
+GamiChat uses WebRTC (Web Real-Time Communication) to establish peer-to-peer media streams between players.
+Users can share their screen or stream their gameplay to other participants in a channel.
+
+SCREEN SHARING WORKFLOW:
+1. When a user clicks the "Share Screen" button in the call controls toolbar, the application invokes the browser's navigator.mediaDevices.getDisplayMedia API.
+2. The system captures the desktop screen buffer at 60fps.
+3. The video stream is compressed using the VP9 video codec.
+4. The media stream is transmitted peer-to-peer using WebRTC Secure RTP (SRTP) protocol.
+5. Receivers decode the stream and render it dynamically in an HTML5 video canvas element.

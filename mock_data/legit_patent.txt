@@ -1,0 +1,15 @@
+PATENT SPECIFICATION & CLAIMS
+Title: Zero-Knowledge Verification Protocol for Selective State Proofs in Distributed Ledger Systems
+Patent Number: US-8888888-B2
+Inventor: Dr. Alice Vance, Cryptography Labs Inc.
+
+ABSTRACT:
+A method for selectively proving state transactions on a distributed ledger using a non-interactive zero-knowledge argument. The system constructs a polynomial relation of state transitions, performs a homomorphic commitment, and evaluates it at a secret challenge point to prove validity without revealing transaction amounts.
+
+CLAIMS:
+1. A zero-knowledge cryptographic proof method comprising:
+   - generating a commitment to a secret input vector using a bilinear pairing-friendly elliptic curve;
+   - computing a polynomial relation P(x) representing a state transition constraint;
+   - applying a linear error-correcting code to evaluate P(x) at a set of public points;
+   - generating an evaluation proof containing homomorphic commitments to the quotients of said polynomial; and
+   - verifying said proof using a non-interactive challenge parameter generated via the Fiat-Shamir heuristic, wherein verification succeeds if and only if the pairing equations evaluate to unity.
